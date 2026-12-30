@@ -84,7 +84,7 @@ nav a:hover {
 
 footer {
 	text-align: center;
-	background: url("/img/bg.jpg");
+	background: url("../img/bg.jpg");
 	padding: 40px 0;
 }
 
@@ -147,6 +147,10 @@ thead {
 	background: #555555;
 	color: white;
 	font-weight: bold;
+}
+
+th {
+	text-align: left;
 }
 
 td, th {
@@ -251,23 +255,78 @@ td, th {
 	margin: 2em auto;
 }
 
-@media screen and (max-width:480px){
+.video iframe {
+	max-width: 100%;
+}
 
-	.caixa,.principal,.conteudo-beneficios,.mapa-conteudos,.video {
+@media screen and (max-width: 980px) {
+
+	.caixa, .principal, .mapa-conteudo, .produtos {
 		width: auto;
+	}
+
+	.principal {
+		padding: 3em 20px;
+	}
+
+	nav {
+		right: 20px;
+	}
+
+	form, table {
+		margin-left: 20px;
+		margin-right: 20px;
+	}
+}
+
+@media screen and (max-width: 700px) {
+
+	.conteudo-beneficios, .video {
+		width: auto;
+		padding: 0 20px;
 	}
 
 	h1 {
 		text-align: center;
+	}
 
+	.titulo-principal {
+		font-size: 1.6em;
 	}
 
 	nav {
 		position: static;
+		text-align: center;
 	}
 
-	.lista-beneficios,.imagem-beneficios{
+	nav li {
+		margin: 0 7px;
+	}
+
+	nav a {
+		font-size: 18px;
+	}
+
+	.lista-beneficios, .imagem-beneficios {
 		width: 100%;
 	}
 
+	.produtos {
+		padding: 30px 20px;
+	}
+
+	.produtos li {
+		display: block;
+		width: auto;
+		margin: 0 0 20px;
+	}
+
+	.input-padrao, .enviar {
+		box-sizing: border-box;
+		width: 100%;
+	}
+
+	.enviar:hover {
+		transform: none;
+	}
 }
