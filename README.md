@@ -22,11 +22,9 @@ HTML5 · CSS3 · Google Fonts · Google Maps e YouTube incorporados
 
 ```bash
 git clone https://github.com/eubastosdev/barbearia-alura.git
-cd barbearia-alura
-python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`. Abrir o `index.html` direto também funciona, mas o fundo do rodapé só aparece com um servidor local, porque o CSS usa o caminho absoluto `/img/bg.jpg`.
+Não há nada para instalar: abra o arquivo `barbearia-alura/index.html` no navegador. A fonte, o mapa e o vídeo precisam de internet.
 
 ## Estrutura
 
@@ -44,14 +42,13 @@ img/                  Fotos, ícones e logotipos
 - Estrutura semântica: cabeçalho, navegação, seções e rodapé
 - Formulários com `label`, tipos de campo e campos obrigatórios
 - Posicionamento, transições e pseudoclasses em CSS
-- Uma primeira adaptação para celulares com media query
+- Adaptação a tablets e celulares com media queries
+- Textos alternativos e marcação correta de tabelas
 
 ## Próximos passos
 
-- [ ] Trocar `/img/bg.jpg` por um caminho relativo, para o fundo funcionar também no GitHub Pages
-- [ ] Completar a adaptação a celulares nas páginas inicial e de produtos
-- [ ] Adicionar textos alternativos às imagens e o atributo `lang` nas páginas de produtos e contato
-- [ ] Corrigir a marcação da tabela de horários
+- [ ] Remover o arquivo `css/style-home.css`, que não está em uso
+- [ ] Enviar o formulário para um serviço de verdade
 
 ## Autor
 

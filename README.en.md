@@ -22,11 +22,9 @@ HTML5 · CSS3 · Google Fonts · embedded Google Maps and YouTube
 
 ```bash
 git clone https://github.com/eubastosdev/barbearia-alura.git
-cd barbearia-alura
-python -m http.server 8000
 ```
 
-Go to `http://localhost:8000`. Opening `index.html` directly also works, but the footer background only shows with a local server, because the CSS uses the absolute path `/img/bg.jpg`.
+There is nothing to install: open `barbearia-alura/index.html` in your browser. The font, map and video need an internet connection.
 
 ## Project structure
 
@@ -44,14 +42,13 @@ img/                  Photos, icons and logos
 - Semantic structure: header, navigation, sections and footer
 - Forms with `label`, input types and required fields
 - Positioning, transitions and pseudo-classes in CSS
-- A first adaptation to phones with a media query
+- Adapting to tablets and phones with media queries
+- Alternative text and correct table markup
 
 ## Next steps
 
-- [ ] Replace `/img/bg.jpg` with a relative path so the background also works on GitHub Pages
-- [ ] Finish adapting the home and services pages to phones
-- [ ] Add alternative text to the images and the `lang` attribute to the services and contact pages
-- [ ] Fix the markup of the opening hours table
+- [ ] Remove `css/style-home.css`, which is not in use
+- [ ] Send the form to a real service
 
 ## Author
 
